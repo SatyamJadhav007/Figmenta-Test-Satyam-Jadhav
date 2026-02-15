@@ -1,0 +1,16 @@
+export const THEMES = [
+  { name: "coffee", label: "Coffee", colors: ["#120C12", "#DD9866", "#10576D"] },
+  { name: "dark", label: "Dark", colors: ["#2A303C", "#6419E6", "#D926A9"] },
+  { name: "light", label: "Light", colors: ["#FFFFFF", "#570DF8", "#F000B8"] },
+  { name: "night", label: "Night", colors: ["#0F1729", "#38BDF8", "#818CF8"] },
+  { name: "dracula", label: "Dracula", colors: ["#282A36", "#FF79C6", "#BD93F9"] },
+  { name: "synthwave", label: "Synthwave", colors: ["#1A103C", "#E779C1", "#58C7F3"] },
+  { name: "cyberpunk", label: "Cyberpunk", colors: ["#FFEE00", "#FF00A0", "#00ECFF"] },
+  { name: "forest", label: "Forest", colors: ["#171212", "#1EB854", "#1DB990"] },
+  { name: "nord", label: "Nord", colors: ["#ECEFF4", "#5E81AC", "#BF616A"] },
+  { name: "sunset", label: "Sunset", colors: ["#1D232A", "#FF865B", "#FD6F9C"] },
+  { name: "luxury", label: "Luxury", colors: ["#09090B", "#DCA54C", "#E8E8E8"] },
+  { name: "dim", label: "Dim", colors: ["#2A303C", "#9FE88D", "#FF7D5C"] },
+  { name: "autumn", label: "Autumn", colors: ["#F2F2F2", "#8C0327", "#D85251"] },
+  { name: "business", label: "Business", colors: ["#202020", "#1C4E80", "#7C909A"] },
+];
